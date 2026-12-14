@@ -49,26 +49,26 @@
       "adapter": "github-release",
       "selection": "latest-stable",
       "repository": "denoland/deno",
-      "version": "v2.9.5",
+      "version": "v2.9.9",
       "assets": [
         {
           "target": "win-x64",
-          "releaseId": 366221590,
-          "releaseTag": "v2.9.5",
-          "releasePublishedAtUtc": "2026-08-06T15:05:43Z",
-          "releaseUrl": "https://github.com/denoland/deno/releases/tag/v2.9.5",
-          "assetId": 503940054,
+          "releaseId": 472624464,
+          "releaseTag": "v2.9.9",
+          "releasePublishedAtUtc": "2026-12-09T10:38:30Z",
+          "releaseUrl": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+          "assetId": 850836204,
           "assetName": "deno-x86_64-pc-windows-msvc.zip",
-          "sourceUrl": "https://github.com/denoland/deno/releases/download/v2.9.5/deno-x86_64-pc-windows-msvc.zip",
+          "sourceUrl": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
           "kind": "zip",
-          "size": 42691248,
-          "sha256": "171efab55ac6b9881fd53ee4c20f8bf3bb1340ffc618483746909014db12216a",
+          "size": 44360302,
+          "sha256": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade",
           "members": [
             {
               "tool": "deno",
               "path": "Tools/win-x64/deno/deno.exe",
-              "size": 97408288,
-              "sha256": "98f8c2a2d470e4ccb04c935c86ff8050817d877762aec5eaeeb9e409ccb3b9fd",
+              "size": 101419296,
+              "sha256": "0c4af03c7512cd49fb3133539a75d4df13359ea4dc60fbf0029c8303ec061b88",
               "licenseNotes": "Deno is distributed under the MIT license and provides the JavaScript runtime for yt-dlp EJS support.",
               "archivePathSuffix": "deno.exe",
               "archivePath": "deno.exe"
@@ -76,10 +76,10 @@
           ],
           "archive": {
             "repository": "damageboy/yt-dlp-tauri",
-            "releaseTag": "toolchain-20260912.1",
-            "assetName": "deno-v2.9.5-deno-x86_64-pc-windows-msvc-171efab55ac6b988.zip",
-            "size": 42691248,
-            "sha256": "171efab55ac6b9881fd53ee4c20f8bf3bb1340ffc618483746909014db12216a"
+            "releaseTag": "toolchain-20261214.1",
+            "assetName": "deno-v2.9.9-deno-x86_64-pc-windows-msvc-efdeb5d780faba02.zip",
+            "size": 44360302,
+            "sha256": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade"
           }
         }
       ]
@@ -89,58 +89,58 @@
       "adapter": "github-release",
       "selection": "previous-complete-month",
       "repository": "yt-dlp/FFmpeg-Builds",
-      "version": "autobuild-2026-07-31-16-16",
+      "version": "autobuild-2026-11-29-21-54",
       "assets": [
         {
           "target": "win-x64",
-          "releaseId": 363192088,
-          "releaseTag": "autobuild-2026-07-31-16-16",
-          "releasePublishedAtUtc": "2026-07-31T16:16:12Z",
-          "releaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-07-31-16-16",
-          "assetId": 496889267,
-          "assetName": "ffmpeg-N-125875-g5d4d3bdc61-win64-gpl.zip",
-          "sourceUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-07-31-16-16/ffmpeg-N-125875-g5d4d3bdc61-win64-gpl.zip",
+          "releaseId": 462695814,
+          "releaseTag": "autobuild-2026-11-29-21-54",
+          "releasePublishedAtUtc": "2026-11-29T21:54:44Z",
+          "releaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-11-29-21-54",
+          "assetId": 810026983,
+          "assetName": "ffmpeg-N-129398-gbfce5ca571-win64-gpl.zip",
+          "sourceUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/ffmpeg-N-129398-gbfce5ca571-win64-gpl.zip",
           "kind": "zip",
-          "size": 169718040,
-          "sha256": "47f131b7a83c9ddc5f25d50e890f2a40201a5402b8fdb8cb31f5dd6bd8e51e45",
+          "size": 206013342,
+          "sha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
           "members": [
             {
               "tool": "ffmpeg",
               "path": "Tools/win-x64/ffmpeg/bin/ffmpeg.exe",
-              "size": 145240576,
-              "sha256": "851aa8ea5366b5af33c0681cc292d662829c7088e9ac96f6e9b37030e6835ba4",
+              "size": 173059584,
+              "sha256": "55277e216975a31c094a5c6359ff4908cb065f8f799ae67e4caadca2b45e29f5",
               "licenseNotes": "GPL build recommended by yt-dlp; redistribution requires the applicable GPL notices and corresponding-source availability.",
               "archivePathSuffix": "bin/ffmpeg.exe",
-              "archivePath": "ffmpeg-N-125875-g5d4d3bdc61-win64-gpl/bin/ffmpeg.exe"
+              "archivePath": "ffmpeg-N-129398-gbfce5ca571-win64-gpl/bin/ffmpeg.exe"
             },
             {
               "tool": "ffprobe",
               "path": "Tools/win-x64/ffmpeg/bin/ffprobe.exe",
-              "size": 145030656,
-              "sha256": "01dd9a776db5df93d0e3a9b8714a7a7500402e8e628cdc68608ed781454f8b71",
+              "size": 172843008,
+              "sha256": "f646e957338a8e6c32199160ed7f478a747b72d6269f974c11cbadfb93ee8cf8",
               "licenseNotes": "Distributed from the same GPL FFmpeg build as ffmpeg.exe.",
               "archivePathSuffix": "bin/ffprobe.exe",
-              "archivePath": "ffmpeg-N-125875-g5d4d3bdc61-win64-gpl/bin/ffprobe.exe"
+              "archivePath": "ffmpeg-N-129398-gbfce5ca571-win64-gpl/bin/ffprobe.exe"
             }
           ],
           "archive": {
             "repository": "damageboy/yt-dlp-tauri",
-            "releaseTag": "toolchain-20260912.1",
-            "assetName": "ffmpeg-windows-autobuild-2026-07-31-16-16-ffmpeg-N-125875-g5d4d3bdc61-win64-gpl-47f131b7a83c9ddc.zip",
-            "size": 169718040,
-            "sha256": "47f131b7a83c9ddc5f25d50e890f2a40201a5402b8fdb8cb31f5dd6bd8e51e45"
+            "releaseTag": "toolchain-20261214.1",
+            "assetName": "ffmpeg-windows-autobuild-2026-11-29-21-54-ffmpeg-N-129398-gbfce5ca571-win64-gpl-ce4085b082cc458f.zip",
+            "size": 206013342,
+            "sha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d"
           }
         }
       ],
       "redistribution": {
         "archiveEligible": true,
         "provenance": {
-          "binaryReleaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-07-31-16-16",
-          "binarySha256": "47f131b7a83c9ddc5f25d50e890f2a40201a5402b8fdb8cb31f5dd6bd8e51e45",
-          "ffmpegSourceRevision": "5d4d3bdc61412641883a45e060e810f80ea7f4b5",
-          "buildRepositoryRevision": "f523eabde4d012ad85cd75e9a3cd6bc619f868c6",
-          "checksumUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-07-31-16-16/checksums.sha256",
-          "checksumSha256": "883484b0c42a6ee16030071820e747f50e14f65026bf2003480824402f3123ed",
+          "binaryReleaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-11-29-21-54",
+          "binarySha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
+          "ffmpegSourceRevision": "bfce5ca571a79b413a9e10f901f0ba23f342c6c9",
+          "buildRepositoryRevision": "2b1ff36a6947f76cfbd987bc2b4da4fd9c18e96a",
+          "checksumUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/checksums.sha256",
+          "checksumSha256": "f80640cda1cc672de4e9a75cdfe0d344688567a914e3a75f33cc3701111b95ba",
           "licenseFiles": [
             "LICENSE",
             "THIRD-PARTY-NOTICES.md"
@@ -153,40 +153,40 @@
       "adapter": "github-release",
       "selection": "latest-stable",
       "repository": "yt-dlp/yt-dlp",
-      "version": "2026.08.19",
+      "version": "2026.12.12",
       "assets": [
         {
           "target": "win-x64",
-          "releaseId": 373411891,
-          "releaseTag": "2026.08.19",
-          "releasePublishedAtUtc": "2026-08-19T23:48:43Z",
-          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.08.19",
-          "assetId": 521488854,
+          "releaseId": 479954157,
+          "releaseTag": "2026.12.12",
+          "releasePublishedAtUtc": "2026-12-13T00:16:44Z",
+          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12",
+          "assetId": 872332768,
           "assetName": "yt-dlp.exe",
-          "sourceUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.08.19/yt-dlp.exe",
+          "sourceUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
           "kind": "file",
-          "size": 17840399,
-          "sha256": "66674953fe251b89f4d08c5f0e35e0728679bd67ab3d7d05c0562af101dd3e7a",
+          "size": 23676803,
+          "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
           "members": [
             {
               "tool": "yt-dlp",
               "path": "Tools/win-x64/yt-dlp/yt-dlp.exe",
-              "size": 17840399,
-              "sha256": "66674953fe251b89f4d08c5f0e35e0728679bd67ab3d7d05c0562af101dd3e7a",
+              "size": 23676803,
+              "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
               "licenseNotes": "Official Windows standalone executable; the combined PyInstaller work is GPLv3+."
             }
           ],
           "archive": {
             "repository": "damageboy/yt-dlp-tauri",
-            "releaseTag": "toolchain-20260912.1",
-            "assetName": "yt-dlp-2026.08.19-yt-dlp-66674953fe251b89.exe",
-            "size": 17840399,
-            "sha256": "66674953fe251b89f4d08c5f0e35e0728679bd67ab3d7d05c0562af101dd3e7a"
+            "releaseTag": "toolchain-20261214.1",
+            "assetName": "yt-dlp-2026.12.12-yt-dlp-4ecf269cf8d492df.exe",
+            "size": 23676803,
+            "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6"
           }
         }
       ]
     }
   ],
-  "revision": "20260912.1",
-  "generatedAtUtc": "2026-09-12T06:59:59.801Z"
+  "revision": "20261214.1",
+  "generatedAtUtc": "2026-12-14T19:28:48.029Z"
 }
